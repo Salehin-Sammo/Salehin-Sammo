@@ -26,9 +26,9 @@ If a few plain rules will do the job, I leave the model out. When a model does m
 
 ### 🧪 Research
 
-**Post-Quantum Cryptography.** [Cryptographic DoS Amplification in Hybrid Post-Quantum Deployments](https://doi.org/10.3390/electronics15153250) (*Electronics*, July 2026) measures what happens when an attacker makes a server use its slowest signature. On an Apple M3 Max, one SLH-DSA signature took **12,255 times** the processor work of one ECDSA P-256 signature. A separate [arXiv preprint](https://arxiv.org/abs/2605.02276) simulates post-quantum signatures on Australia's New Payments Platform.
+**Post-Quantum Cryptography.** [Cryptographic DoS Amplification in Hybrid Post-Quantum Deployments](https://doi.org/10.3390/electronics15153250) (*Electronics*, July 2026) measures what happens when an attacker makes a server use its slowest signature. On an Apple M3 Max, one SLH-DSA-SHA2-128s signature took **12,255 times** the processor work of one ECDSA P-256 signature. A separate [arXiv preprint](https://arxiv.org/abs/2605.02276) simulates post-quantum signatures on Australia's New Payments Platform.
 
-**Quantum Machine Learning.** [Two Methodological Pitfalls in Matched-Parameter Quantum–Classical Benchmarking](https://doi.org/10.3390/electronics15204723) (*Electronics*, October 2026) compares small quantum circuits with ordinary neural networks of about the same size. The job is to decide whether two sentences mean the same thing. It shows two ways that comparison can mislead you. The [code](https://github.com/Salehin-Sammo/quantum-hybrid-sbert) is public.
+**Quantum Machine Learning.** [Two Methodological Pitfalls in Matched-Parameter Quantum–Classical Benchmarking](https://doi.org/10.3390/electronics15204723) (*Electronics*, October 2026) compares small quantum circuits with ordinary neural networks of about the same size. Each has to decide whether two sentences mean the same thing. The paper shows two ways that comparison can mislead you. The [code](https://github.com/Salehin-Sammo/quantum-hybrid-sbert) is public.
 
 I'm first author on both journal papers and I've reviewed for *IEEE Internet Computing*.
 
