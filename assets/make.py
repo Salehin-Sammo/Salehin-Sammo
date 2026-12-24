@@ -171,10 +171,10 @@ def header():
     svg("header.svg", W, H, "I build systems. Then I try to break them.", body + f'<g class="live">{words(True)}</g><g class="still">{words(False)}</g>' + foot)
 
 CARDS = [
-    ("student-systems", SUN, "hub", "Monitoring live", "Connecting student records, Moodle and Microsoft 365", "It records every change before sending it and holds anything uncertain for a person. The first part, an hourly read-only check, is live.", "Python, Microsoft Graph"),
+    ("student-systems", SUN, "hub", "Monitoring live", "Connecting student records, Moodle and Microsoft 365", "It's built to record every change before sending it and hold anything uncertain for a person. So far only the hourly read-only check is live.", "Python, Microsoft Graph"),
     ("document-pipeline", PINK, "pages", "Delivered", "Document extraction that knows when to ask", "It sorts PDFs, pulls out the fields and sends uncertain files to a reviewer. Files needing no manual review rose from 60% to 90%.", "Azure AI Document Intelligence"),
     ("tilt", SKY, "bubble", "Live", "Tilt, a student lead platform on Azure", "Students ask questions, advisors answer and an AI assistant passes complaints and refunds to a person. I was the only developer.", ".NET 9, Next.js, Terraform"),
-    ("crm", MINT, "bars", "In production", "A CRM that replaced a firm's spreadsheets", "Built with one other engineer. I did the commission engine, the document readers and the AWS platform.", ".NET, Next.js, AWS"),
+    ("crm", MINT, "bars", "In production", "A CRM that replaced a firm's spreadsheets", "Built with one other engineer. I did the commission engine, the document readers and most of the front end.", ".NET, Next.js, AWS"),
     ("invoice-checker", CORAL, "coin", "Demo", "An invoice checker where the AI can't approve", "An agent gathers the order, the delivery record and the policy. Ordinary code makes the decision. All the data is invented.", "Microsoft Foundry, MCP"),
     ("pqcanary", CREAM, "lock", "Prototype", "pqcanary, which finds cryptography at risk", "It checks code, servers and DNS for cryptography a quantum computer could break, then gives a letter grade. It isn't released yet.", "Python, CycloneDX"),
 ]

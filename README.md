@@ -21,10 +21,10 @@ I'm doing a Master of ICT Research at Melbourne Institute of Technology too, due
 Most of this code is private because it belongs to the organisations I built it for. There's more about each one on [my website](https://sammo.vercel.app).
 
 <p align="center">
-  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/student-systems.svg" width="410" alt="Connecting student records, Moodle and Microsoft 365. Monitoring is live. The service records every change before sending it and holds anything uncertain for a person. Python and Microsoft Graph."></a>
+  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/student-systems.svg" width="410" alt="Connecting student records, Moodle and Microsoft 365. It's built to record every change before sending it and hold anything uncertain for a person. So far only the hourly read-only check is live. Python and Microsoft Graph."></a>
   <a href="https://sammo.vercel.app/projects"><img src="assets/cards/document-pipeline.svg" width="410" alt="Document extraction that knows when to ask. Delivered. It sorts PDFs, pulls out the fields and sends uncertain files to a reviewer. Files needing no manual review rose from 60% to 90%. Azure AI Document Intelligence."></a>
   <a href="https://sammo.vercel.app/project/tilt"><img src="assets/cards/tilt.svg" width="410" alt="Tilt, a student lead platform on Azure. Live. Students ask questions, advisors answer and an AI assistant passes complaints and refunds to a person. I was the only developer. .NET 9, Next.js and Terraform."></a>
-  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/crm.svg" width="410" alt="A CRM that replaced a firm's spreadsheets. In production. Built with one other engineer. I did the commission engine, the document readers and the AWS platform. .NET, Next.js and AWS."></a>
+  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/crm.svg" width="410" alt="A CRM that replaced a firm's spreadsheets. In production. Built with one other engineer. I did the commission engine, the document readers and most of the front end. .NET, Next.js and AWS."></a>
   <a href="https://sammo.vercel.app/projects"><img src="assets/cards/invoice-checker.svg" width="410" alt="An invoice checker where the AI can't approve. Demo. An agent gathers the order, the delivery record and the policy, then ordinary code makes the decision. All the data is invented. Microsoft Foundry and MCP."></a>
   <a href="https://sammo.vercel.app/projects"><img src="assets/cards/pqcanary.svg" width="410" alt="pqcanary, which finds cryptography at risk. Prototype. It checks code, servers and DNS for cryptography a quantum computer could break, then gives a letter grade. It isn't released yet. Python and CycloneDX."></a>
 </p>
@@ -38,7 +38,7 @@ I'm first author on two journal papers and three accepted conference papers.
 **An attacker can make a server do the slow kind of signing.** In [Cryptographic DoS Amplification in Hybrid Post-Quantum Deployments](https://doi.org/10.3390/electronics15153250) (*Electronics*, July 2026) my co-authors and I measured what that costs on five processors.
 
 <p align="center">
-  <a href="https://doi.org/10.3390/electronics15153250"><img src="assets/signatures.svg" width="640" alt="Bar chart of the work to make one SLH-DSA-SHA2-128s signature against one ECDSA P-256 signature on the same machine. AWS Graviton3 14,272 times, Apple M3 Max 12,255 times, Intel Ice Lake 4,389 times, Intel Cascade Lake 4,165 times and AMD EPYC Milan 3,904 times."></a>
+  <a href="https://doi.org/10.3390/electronics15153250"><img src="assets/signatures.svg" width="640" alt="Bar chart comparing the median time to make one SLH-DSA-SHA2-128s signature with one ECDSA P-256 signature on the same machine, from Table A1 of the paper. AWS Graviton3 14,272 times, Apple M3 Max 12,255 times, Intel Ice Lake 4,389 times, Intel Cascade Lake 4,165 times and AMD EPYC Milan 3,904 times."></a>
 </p>
 
 **Some quantum results come from the comparison, not the computer.** [Two Methodological Pitfalls in Matched-Parameter Quantum–Classical Benchmarking](https://doi.org/10.3390/electronics15204723) (*Electronics*, October 2026) sets small quantum circuits against ordinary neural networks of about the same size. It shows two ways that comparison can mislead you.
