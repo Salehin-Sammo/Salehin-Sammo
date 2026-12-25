@@ -16,6 +16,10 @@ If a few plain rules will do the job, I leave the AI model out. When a model doe
 
 I'm doing a Master of ICT Research at Melbourne Institute of Technology too, due in 2027. A large quantum computer could forge the signatures that web servers and payment systems rely on today. I test how the move to safer ones can fail.
 
+## Certifications
+
+<img src="assets/chips/ai-500-multi-agent-ai-solutions-expert.svg" alt="AI-500 Multi-Agent AI Solutions Expert"> <img src="assets/chips/az-305-azure-solutions-architect-expert.svg" alt="AZ-305 Azure Solutions Architect Expert"> <img src="assets/chips/ab-100-agentic-ai-business-solutions-architect.svg" alt="AB-100 Agentic AI Business Solutions Architect"> <img src="assets/chips/ai-103-ai-apps-and-agents-developer-associate.svg" alt="AI-103 AI Apps and Agents Developer Associate"> <img src="assets/chips/az-104-azure-administrator-associate.svg" alt="AZ-104 Azure Administrator Associate"> <img src="assets/chips/ccna-cisco-certified-network-associate.svg" alt="CCNA Cisco Certified Network Associate">
+
 ## What I've built
 
 Most of this code is private because it belongs to the organisations I built it for. There's more about each one on [my website](https://sammo.vercel.app).
@@ -76,7 +80,3 @@ There's also a [preprint](https://arxiv.org/abs/2605.02276) that simulates post-
 
 **Security research**<br>
 <img src="assets/chips/post-quantum-cryptography.svg" alt="Post-quantum cryptography"> <img src="assets/chips/tamarin.svg" alt="Tamarin">
-
-## Certifications
-
-<img src="assets/chips/ai-500-multi-agent-ai-solutions-expert.svg" alt="AI-500 Multi-Agent AI Solutions Expert"> <img src="assets/chips/az-305-azure-solutions-architect-expert.svg" alt="AZ-305 Azure Solutions Architect Expert"> <img src="assets/chips/ab-100-agentic-ai-business-solutions-architect.svg" alt="AB-100 Agentic AI Business Solutions Architect"> <img src="assets/chips/ai-103-ai-apps-and-agents-developer-associate.svg" alt="AI-103 AI Apps and Agents Developer Associate"> <img src="assets/chips/az-104-azure-administrator-associate.svg" alt="AZ-104 Azure Administrator Associate"> <img src="assets/chips/ccna-cisco-certified-network-associate.svg" alt="CCNA Cisco Certified Network Associate">
