@@ -10,13 +10,15 @@
 
 # Hi, I'm Sammo.
 
-I'm IT Manager at TITAN Higher Education in Melbourne. My biggest job is a service I designed to keep student records, Moodle and Microsoft 365 in step. Its first part, an hourly read-only check, is live. I've also built a first-line support agent in Microsoft Foundry, for a service desk that's still in testing.
+I'm IT Manager at TITAN Higher Education in Melbourne. I work out what people need, build it in Azure and Microsoft 365, add AI where it earns its place and lock the whole thing down. That takes in cloud, identity, security, student systems and the public website, and I design and build as well as run it.
 
-I joined TITAN in July 2026 as AI & Systems Engineer and moved into the IT Manager role in November. By the end of October I'd launched the public website and led both the move of 234 accounts to new Microsoft 365 sign-ins and the retirement of an inherited server room.
+Day to day, I decide how staff and students sign in, which system holds the right copy of a record and what software may change without approval. If a few plain rules will do the job, I leave AI out. When a model does make the call, anything it isn't sure about goes to a person.
 
-If a few plain rules will do the job, I leave the AI model out. When a model does make the call, anything it isn't sure about goes to a person.
+I joined in July 2026 as AI & Systems Engineer and became IT Manager four months later. In that time I launched the public website and led both the move of 234 accounts to new Microsoft 365 sign-ins and the retirement of an inherited server room. Before TITAN I built document AI that raised the share of files needing no manual review from 60% to 90%. I also built a student platform as its only developer.
 
-I'm doing a Master of ICT Research at Melbourne Institute of Technology too, due in 2027. A large quantum computer could forge the signatures that web servers and payment systems rely on today. I test how the move to safer ones can fail.
+My other big job is research. The internet has to replace much of the cryptography it runs on before a quantum computer can break it, and I hunt for what could go wrong on the way. Digital signatures are how your browser checks it has reached the right website and how a bank can check that a payment message is genuine. A large quantum computer could forge the ones in use today. New ones designed to resist it already exist, but the switch will take years, and servers will have to handle old and new side by side until it's done.
+
+That's the part I test. My co-authors and I attack our own test servers to see how an attacker could use a slow new signature to tie them up, and we work out how to stop it. We simulate payments by the million to see whether the new signatures are quick enough for instant transfers. I also check whether the tests behind AI agents and quantum models hold up, because an unfair test can make a model look better or worse than it is. Two papers are published and three more accepted, all as first author, and my Master of ICT Research at Melbourne Institute of Technology is due in 2027.
 
 ## Certifications
 
