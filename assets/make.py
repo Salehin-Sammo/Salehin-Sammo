@@ -106,6 +106,11 @@ SHAPES = {
     "bars": [box(-2.2, -2, -1.2, -.6), box(-.5, -2, .5, .6), box(1.2, -2, 2.2, 2)],
     "coin": [arc(0, 0, 2.2, 2.2), arc(0, .5, .75, .5, .25, 1.5), arc(0, -.5, .75, .5, -.75, .5), [(0, 1.4), (0, -1.4)]],
     "lock": [box(-1.7, -2.1, 1.7, .4), arc(0, .4, 1.1, 1.7, 0, 1), [(0, -.5), (0, -1.2)]],
+    "rack": [box(-1.6, -2.3, 1.6, 2.3), [(-1.6, .77), (1.6, .77)], [(-1.6, -.77), (1.6, -.77)], [(.4, 1.5), (.9, 1.5)], [(.4, 0), (.9, 0)], [(.4, -1.5), (.9, -1.5)]],
+    "clock": [arc(0, 0, 2.2, 2.2), [(0, 1.4), (0, 0), (1, -.6)]],
+    "chain": [arc(-1.1, 0, 1.4, .95), arc(1.1, 0, 1.4, .95)],
+    "arrow": [[(-2.4, 0), (2.3, 0)], [(.8, 1.6), (2.4, 0), (.8, -1.6)]],
+    "cap": [[(-2.6, .6), (0, 1.7), (2.6, .6), (0, -.5), (-2.6, .6)], [(-1.4, .1), (-1.4, -1.2), (0, -1.7), (1.4, -1.2), (1.4, .1)], [(2.6, .6), (2.6, -1.2)]],
 }
 
 
@@ -178,9 +183,20 @@ CARDS = [
     ("invoice-checker", CORAL, "coin", "Demo", "An invoice checker where the AI can't approve", "An agent gathers the order, the delivery record and the policy. Ordinary code makes the decision. All the data is invented.", "Microsoft Foundry, MCP"),
     ("pqcanary", CREAM, "lock", "Prototype", "pqcanary, which finds cryptography at risk", "It checks code, servers and DNS for cryptography a quantum computer could break, then gives a letter grade. It isn't released yet.", "Python, CycloneDX"),
 ]
-def cards():
+# The last item is where the paper is or will be. Findings come from the papers or their pages on the website.
+RESEARCH = [
+    ("slow-signatures", CORAL, "rack", "Published", "Forcing a server to use its slowest signature", "It took up to 14,272 times the processor work of a common one. We attacked our own test server and built a filter that stopped every slow request.", "Electronics, July 2026"),
+    ("quantum-comparison", SKY, "bars", "Published", "Quantum against ordinary AI, compared fairly", "Matching the two models by size wasn't enough. The same small correction to both removed 61% to 76% of the gap between them.", "Electronics, October 2026"),
+    ("agent-collusion", PINK, "bubble", "Accepted", "Would a monitor notice AI agents colluding?", "In one benchmark, the records match a monitor that never saw the final replies. In another, agents could write where the judge can't see.", "AISC, February 2027"),
+    ("tls-promises", SUN, "lock", "Accepted", "When should a client drop a security promise?", "Only once the opening handshake completes. Even then, two overlapping connections could wipe out the newest promise in our tests.", "ICETE, February 2027"),
+    ("tls-gateways", MINT, "arrow", "Accepted", "When only half of a connection is post-quantum", "A scanner found the new encryption at both ends of a gateway, yet every restricted request broke the rule. Our audit tracks each one.", "ICETE, February 2027"),
+    ("instant-payments", CREAM, "clock", "Preprint", "Can Australia's instant payments go post-quantum?", "We simulated 80 million. Six of seven new signature setups fit easily inside the two-second limit. The other couldn't keep up at a big bank.", "arXiv, May 2026"),
+    ("bitcoin", SUN, "chain", "Preprint", "Moving Bitcoin to post-quantum signatures", "I set out six stages and what to check before each one. On a private test chain, a weak rule let coins move where nobody could spend them.", "arXiv, December 2026"),
+    ("thesis", SKY, "cap", "In progress", "My master's thesis on post-quantum TLS", "What it costs to run old and new credentials together, how it can go wrong and what can be proven. Findings follow once it's examined.", "Due in 2027"),
+]
+def cards(folder, rows):
     W, H = 410, 272
-    for file, fill, form, status, title, text, stack in CARDS:
+    for file, fill, form, status, title, text, stack in rows:
         pw = width("mono", status, 13) + 24
         d = outline("mono", status, 13, 36, 45); y = 100
         lines = wrap("display", title, 24, 250)
@@ -194,7 +210,7 @@ def cards():
         assert y <= 240, (title, y)
         d += outline("sans-bold", stack, 14, 24, 246)
         pill = f'<rect x="24" y="26" width="{n1(pw)}" height="28" rx="14" fill="{WHITE}" stroke="{INK}" stroke-width="2"/>'
-        svg(f"cards/{file}.svg", W, H, title.replace("&", "&amp;"), shades() + panel(W, H, fill) + pill + (hub(338, 88) if form == "hub" else drawing(SHAPES[form], 46, 336, 88, 22, 6)) + f'<path d="{d}" fill="{INK}"/>')
+        svg(f"{folder}/{file}.svg", W, H, title.replace("&", "&amp;"), shades() + panel(W, H, fill) + pill + (hub(338, 88) if form == "hub" else drawing(SHAPES[form], 46, 336, 88, 22, 6)) + f'<path d="{d}" fill="{INK}"/>')
 
 ROWS = [("AWS Graviton3", 14272), ("Apple M3 Max", 12255), ("Intel Ice Lake", 4389), ("Intel Cascade Lake", 4165), ("AMD EPYC Milan", 3904)]
 def chart():
@@ -229,5 +245,5 @@ def pills():
             svg(f"chips/{slug(text)}.svg", w, 34, text, panel(w, 34, fill, 14.5, 2.5, 2) + f'<path d="{outline("sans-bold", text, 14.5, 12.75, 20.8)}" fill="{INK}"/>')
 
 if __name__ == "__main__":
-    header(); cards(); chart(); pills()
+    header(); cards("cards", CARDS); cards("research", RESEARCH); chart(); pills()
     files = sorted(HERE.rglob("*.svg")); print(len(files), "pictures,", sum(f.stat().st_size for f in files) // 1024, "KB")
