@@ -41,13 +41,13 @@ Most of this code is private because it belongs to the organisations I built it 
 
 ## What I've researched
 
-I'm first author on every paper here. A card opens the paper if it's public, or its page on [my website](https://sammo.vercel.app/research) if it isn't out yet.
+I'm first author on the seven papers below. A card opens the paper if it's public, or its page on [my website](https://sammo.vercel.app/research) if it isn't out yet.
 
 <p align="center">
   <a href="https://doi.org/10.3390/electronics15153250"><img src="assets/research/slow-signatures.svg" width="410" alt="Forcing a server to use its slowest signature. Published. It took up to 14,272 times the processor work of a common one. We attacked our own test server and built a filter that stopped every slow request. Electronics, July 2026."></a>
   <a href="https://doi.org/10.3390/electronics15204723"><img src="assets/research/quantum-comparison.svg" width="410" alt="Quantum against ordinary AI, compared fairly. Published. Matching the two models by size wasn't enough. The same small correction to both removed 61% to 76% of the gap between them. Electronics, October 2026."></a>
-  <a href="https://sammo.vercel.app/research-ai-agent-collusion"><img src="assets/research/agent-collusion.svg" width="410" alt="Would a monitor notice AI agents colluding? Accepted. We checked two public benchmarks. One monitor never got the agents' final replies. In the other, agents could write where the judge never looks. AISC, February 2027."></a>
-  <a href="https://sammo.vercel.app/research-tls-commitments"><img src="assets/research/tls-promises.svg" width="410" alt="When may a client forget a security promise? Accepted. Only once the connection completes. Even then, two overlapping connections could wipe out the newest promise in our tests. ICETE, February 2027."></a>
+  <a href="https://sammo.vercel.app/research-ai-agent-collusion"><img src="assets/research/agent-collusion.svg" width="410" alt="Would a monitor notice AI agents colluding? Accepted. In one benchmark, the records match a monitor that never saw the final replies. In another, agents could write where the judge can't see. AISC, February 2027."></a>
+  <a href="https://sammo.vercel.app/research-tls-commitments"><img src="assets/research/tls-promises.svg" width="410" alt="When should a client drop a security promise? Accepted. Only once the opening handshake completes. Even then, two overlapping connections could wipe out the newest promise in our tests. ICETE, February 2027."></a>
   <a href="https://sammo.vercel.app/research-tls-gateways"><img src="assets/research/tls-gateways.svg" width="410" alt="When only half of a connection is post-quantum. Accepted. A scanner found the new encryption at both ends of a gateway, yet every restricted request broke the rule. Our audit tracks each one. ICETE, February 2027."></a>
   <a href="https://arxiv.org/abs/2605.02276"><img src="assets/research/instant-payments.svg" width="410" alt="Can Australia's instant payments go post-quantum? Preprint. We simulated 80 million. Six of seven new signature setups fit easily inside the two-second limit. The other couldn't keep up at a big bank. arXiv, May 2026."></a>
   <a href="https://arxiv.org/abs/2612.38273"><img src="assets/research/bitcoin.svg" width="410" alt="Moving Bitcoin to post-quantum signatures. Preprint. I set out six stages and what to check before each one. On a private test chain, a weak rule let coins move where nobody could spend them. arXiv, December 2026."></a>
@@ -87,7 +87,7 @@ The results of these aren't out yet. Each link explains the question and how I'm
 | [Can training find a pattern a quantum circuit can hold?](https://sammo.vercel.app/research-quantum-parity) | In progress |
 | [Do quantum computers help language models yet?](https://sammo.vercel.app/research-qml-llm-review) | In progress |
 
-I'm also second author on [three projects my co-authors lead](https://sammo.vercel.app/research-with-co-authors). My first research project was in 2023, [training BERT to answer medical questions](https://sammo.vercel.app/research-medical-qa). Its score rose from 0.640 to 0.767, though I later found faults that leave the real gain uncertain.
+I'm also second author on [three projects my co-authors lead](https://sammo.vercel.app/research-with-co-authors). In 2023 I [trained BERT to answer medical questions](https://sammo.vercel.app/research-medical-qa). Its F1 score rose from 0.640 to 0.767, though a later check found faults that leave the real gain uncertain.
 
 ## Code you can open
 
