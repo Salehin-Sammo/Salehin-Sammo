@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://sammo.vercel.app"><img src="assets/header.svg" width="900" alt="I build systems. Then I try to break them. Nazmus Salehin Sammo, AI and systems engineer in Melbourne."></a>
+  <a href="https://sammo.vercel.app"><img src="assets/header.svg" width="900" alt="I build systems. Then I try to break them. Nazmus Salehin Sammo, IT Manager and AI Engineer in Melbourne."></a>
 </p>
 
 <p align="center">
@@ -10,7 +10,9 @@
 
 # Hi, I'm Sammo.
 
-I run IT at TITAN Higher Education in Melbourne. In October 2026 I led the move of 234 accounts to new Microsoft 365 sign-ins and launched the public website. Now I'm leading the build of the service that will keep student records, Moodle and Microsoft 365 in step. I've also built a first-line support agent in Microsoft Foundry, for a service desk that's still in testing.
+I'm IT Manager at TITAN Higher Education in Melbourne. My biggest job is a service I designed to keep student records, Moodle and Microsoft 365 in step. Its first part, an hourly read-only check, is live. I've also built a first-line support agent in Microsoft Foundry, for a service desk that's still in testing.
+
+I joined TITAN in July 2026 as AI & Systems Engineer and moved into the IT Manager role in November. By the end of October I'd launched the public website and led both the move of 234 accounts to new Microsoft 365 sign-ins and the retirement of an inherited server room.
 
 If a few plain rules will do the job, I leave the AI model out. When a model does make the call, anything it isn't sure about goes to a person.
 
@@ -25,12 +27,12 @@ I'm doing a Master of ICT Research at Melbourne Institute of Technology too, due
 Most of this code is private because it belongs to the organisations I built it for. There's more about each one on [my website](https://sammo.vercel.app).
 
 <p align="center">
-  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/student-systems.svg" width="410" alt="Connecting student records, Moodle and Microsoft 365. It's built to record every change before sending it and hold anything uncertain for a person. So far only the hourly read-only check is live. Python and Microsoft Graph."></a>
-  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/document-pipeline.svg" width="410" alt="Document extraction that knows when to ask. Delivered. It sorts PDFs, pulls out the fields and sends uncertain files to a reviewer. Files needing no manual review rose from 60% to 90%. Azure AI Document Intelligence."></a>
+  <a href="https://sammo.vercel.app/project/student-systems-integration"><img src="assets/cards/student-systems.svg" width="410" alt="Connecting student records, Moodle and Microsoft 365. It's built to record every change before sending it and hold anything uncertain for a person. So far only the hourly read-only check is live. Python and Microsoft Graph."></a>
+  <a href="https://sammo.vercel.app/project/document-pipeline"><img src="assets/cards/document-pipeline.svg" width="410" alt="Document extraction that knows when to ask. Delivered. It sorts PDFs, pulls out the fields and sends uncertain files to a reviewer. Files needing no manual review rose from 60% to 90%. Azure AI Document Intelligence."></a>
   <a href="https://sammo.vercel.app/project/tilt"><img src="assets/cards/tilt.svg" width="410" alt="Tilt, a student lead platform on Azure. Live. Students ask questions, advisors answer and an AI assistant passes complaints and refunds to a person. I was the only developer. .NET 9, Next.js and Terraform."></a>
-  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/crm.svg" width="410" alt="A CRM that replaced a firm's spreadsheets. In production. Built with one other engineer. I did the commission engine, the document readers and most of the front end. .NET, Next.js and AWS."></a>
-  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/invoice-checker.svg" width="410" alt="An invoice checker where the AI can't approve. Demo. An agent gathers the order, the delivery record and the policy, then ordinary code makes the decision. All the data is invented. Microsoft Foundry and MCP."></a>
-  <a href="https://sammo.vercel.app/projects"><img src="assets/cards/pqcanary.svg" width="410" alt="pqcanary, which finds cryptography at risk. Prototype. It checks code, servers and DNS for cryptography a quantum computer could break, then gives a letter grade. It isn't released yet. Python and CycloneDX."></a>
+  <a href="https://sammo.vercel.app/project/education-crm"><img src="assets/cards/crm.svg" width="410" alt="A CRM that replaced a firm's spreadsheets. In production. Built with one other engineer. I did the commission engine, the document readers, most of the front end and the AWS hosting. .NET, Next.js and AWS."></a>
+  <a href="https://sammo.vercel.app/project/invoice-checker"><img src="assets/cards/invoice-checker.svg" width="410" alt="An invoice checker where the AI can't approve. Demo. An agent gathers the order, the delivery record and the policy, then ordinary code makes the decision. All the data is invented. Microsoft Foundry and MCP."></a>
+  <a href="https://sammo.vercel.app/project/pqcanary"><img src="assets/cards/pqcanary.svg" width="410" alt="pqcanary, which finds cryptography at risk. Prototype. It checks code, servers and DNS for cryptography a quantum computer could break, then gives a letter grade. It isn't released yet. Python and CycloneDX."></a>
 </p>
 
 **[See the rest of my projects](https://sammo.vercel.app/projects)**

@@ -163,7 +163,7 @@ def header():
             s += f'<g transform="translate({n1(x + w / 2)} {n1(y - 22 + dy)})">{hop}{glyph}</g>'; x += w
         return s + f'<path d="{outline("display", "them.", size, x + 14, y, -1.6)}" fill="{INK}"/>'
     name = f'<path d="{outline("display", "Nazmus Salehin Sammo", 25, 46, 78)}" fill="{INK}"/>'
-    foot = f'<path d="{outline("sans-bold", "AI and systems engineer in Melbourne", 21, 46, 345)}" fill="{INK}"/>'
+    foot = f'<path d="{outline("sans-bold", "IT Manager and AI Engineer in Melbourne", 21, 46, 345)}" fill="{INK}"/>'
     css = "<style>.still{display:none}@media (prefers-reduced-motion:reduce){.live{display:none}.still{display:inline}}</style>"
     clip = f'<clipPath id="c"><rect x="3" y="3" width="{W - 13}" height="{H - 13}" rx="26"/></clipPath>'
     body = css + shades() + clip + panel(W, H, SUN, 28, 8, 4) + '<g clip-path="url(#c)">'
@@ -174,7 +174,7 @@ CARDS = [
     ("student-systems", SUN, "hub", "Monitoring live", "Connecting student records, Moodle and Microsoft 365", "It's built to record every change before sending it and hold anything uncertain for a person. So far only the hourly read-only check is live.", "Python, Microsoft Graph"),
     ("document-pipeline", PINK, "pages", "Delivered", "Document extraction that knows when to ask", "It sorts PDFs, pulls out the fields and sends uncertain files to a reviewer. Files needing no manual review rose from 60% to 90%.", "Azure AI Document Intelligence"),
     ("tilt", SKY, "bubble", "Live", "Tilt, a student lead platform on Azure", "Students ask questions, advisors answer and an AI assistant passes complaints and refunds to a person. I was the only developer.", ".NET 9, Next.js, Terraform"),
-    ("crm", MINT, "bars", "In production", "A CRM that replaced a firm's spreadsheets", "Built with one other engineer. I did the commission engine, the document readers and most of the front end.", ".NET, Next.js, AWS"),
+    ("crm", MINT, "bars", "In production", "A CRM that replaced a firm's spreadsheets", "Built with one other engineer. I did the commission engine, the document readers, most of the front end and the AWS hosting.", ".NET, Next.js, AWS"),
     ("invoice-checker", CORAL, "coin", "Demo", "An invoice checker where the AI can't approve", "An agent gathers the order, the delivery record and the policy. Ordinary code makes the decision. All the data is invented.", "Microsoft Foundry, MCP"),
     ("pqcanary", CREAM, "lock", "Prototype", "pqcanary, which finds cryptography at risk", "It checks code, servers and DNS for cryptography a quantum computer could break, then gives a letter grade. It isn't released yet.", "Python, CycloneDX"),
 ]
